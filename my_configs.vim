@@ -1,12 +1,10 @@
-" Colorscheme
-if has('termguicolors')
-  set termguicolors
-endif
-
-set background=dark
-set background=light
 "set notermguicolors
-"let g:solarized_termcolors = 256
+"if has('termguicolors')
+"  set termguicolors
+"endif
+"
+"set background=dark
+"set background=light
 "colorscheme solarized
 "colorscheme peaksea
 "colorscheme papercolor
@@ -21,8 +19,10 @@ set background=light
 "colorscheme RetroTheme
 "colorscheme Ayu
 "colorscheme AyuMirage
-colorscheme monokai
+"colorscheme monokai
 "colorscheme VintageLight
+
+hi Search cterm=reverse ctermfg=3 ctermbg=NONE
 
 set signcolumn=no
 set nu
