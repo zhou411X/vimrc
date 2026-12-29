@@ -1,4 +1,3 @@
-" Colorscheme
 if has('termguicolors')
   set termguicolors
 endif
@@ -9,7 +8,8 @@ set background=dark
 "let g:solarized_termcolors = 256
 "colorscheme solarized
 "colorscheme peaksea
-colorscheme papercolor
+"colorscheme papercolor
+colorscheme claude
 "colorscheme gruvbox
 "colorscheme TokyoNight
 "colorscheme TokyoNightStorm
